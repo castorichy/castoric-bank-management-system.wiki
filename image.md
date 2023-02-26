@@ -1,0 +1,1 @@
+![System flow chart](https://github.com/castorichy/castoric-bank-management-system/blob/main/Src/Images/uc-1.png)
